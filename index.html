@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydroponics Remote Relay Controller</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Hydroponics Dashboard</h1>
+      <p class="subtitle">Managing 240V AC Greenhouse Components</p>
+      <div id="connection-status" class="connection loading">Connecting to Sheets...</div>
+    </header>
+
+    <main id="relay-grid" class="grid hidden">
+      <!-- Cards will be populated dynamically by script.js based on Google Sheet Headers -->
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
